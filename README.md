@@ -1,3 +1,18 @@
+
+
+
+
+🎥 Project Demo Video
+
+Watch the complete SkillSprint project demonstration:
+
+[Click here to watch the project demo](https://drive.google.com/file/d/1ItRzOAixMivzSPZBv8fcPc9YYzTTnfad/view?usp=sharing)
+
+
+
+
+
+
 🚀 SkillSprint 2026
 SkillSprint 2026 is an AI-powered placement preparation platform that helps students prepare smarter through personalized guidance, skill-gap analysis, adaptive daily tasks, AI interviews, and progress tracking.
 
