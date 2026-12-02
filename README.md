@@ -1,12 +1,8 @@
 
 
+Website Link 🔗 
 
-
-🎥 Project Demo Video
-
-Watch the complete SkillSprint project demonstration:
-
-[Click here to watch the project demo](https://drive.google.com/file/d/1ItRzOAixMivzSPZBv8fcPc9YYzTTnfad/view?usp=sharing)
+[Click here to watch the project demo](https://skillsprint-fu5p.onrender.com/)
 
 
 
