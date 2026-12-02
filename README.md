@@ -181,13 +181,7 @@ SUPABASE_URL=
 SUPABASE_ANON_KEY=
 SUPABASE_SERVICE_ROLE_KEY=
 
-GEMINI_API_KEY=
-👥 Team Node Knights
-Team Members
-Vishal
-Preeti
-Neha
-Akshat
+
 🎯 Future Improvements
 Resume Scoring System
 Company-Specific Interview Preparation
