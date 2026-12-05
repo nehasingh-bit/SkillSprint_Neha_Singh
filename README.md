@@ -12,7 +12,7 @@ Please wait up to **30 seconds** for the website to load completely. The initial
 
 
 🚀 SkillSprint 2026
-SkillSprint 2026 is an AI-powered placement preparation platform that helps students prepare smarter through personalized guidance, skill-gap analysis, adaptive daily tasks, AI interviews, and progress tracking.
+is an AI-powered placement preparation platform that helps students prepare smarter through personalized guidance, skill-gap analysis, adaptive daily tasks, AI interviews, and progress tracking.
 
 Instead of overwhelming students with generic resources, SkillSprint acts as a personal AI placement coach that provides clear daily direction based on the user's skills, target role, progress, and mood.
 
